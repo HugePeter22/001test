@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小闹钟</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="clock-container">
+            <h1>小闹钟</h1>
+
+            <!-- 当前时间显示 -->
+            <div class="current-time">
+                <div id="currentTime" class="time-display">00:00:00</div>
+                <div id="currentDate" class="date-display"></div>
+            </div>
+
+            <!-- 设置闹钟 -->
+            <div class="alarm-setter">
+                <h2>设置闹钟</h2>
+                <div class="time-inputs">
+                    <input type="number" id="alarmHour" min="0" max="23" placeholder="时" value="08">
+                    <span>:</span>
+                    <input type="number" id="alarmMinute" min="0" max="59" placeholder="分" value="00">
+                </div>
+                <button id="setAlarm" class="btn btn-set">设置闹钟</button>
+            </div>
+
+            <!-- 闹钟列表 -->
+            <div class="alarm-list">
+                <h3>已设置的闹钟</h3>
+                <div id="alarmItems" class="alarm-items">
+                    <p class="no-alarms">暂无闹钟</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 闹钟响铃模态框 -->
+    <div id="alarmModal" class="modal">
+        <div class="modal-content">
+            <h2>⏰ 闹钟响了！</h2>
+            <p class="alarm-time-display"></p>
+            <button id="stopAlarm" class="btn btn-stop">关闭闹钟</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
